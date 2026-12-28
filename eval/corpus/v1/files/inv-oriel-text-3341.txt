@@ -1,0 +1,28 @@
+Oriel Print & Packaging Co.
+455 Rue Saint-Paul Ouest
+Montreal, QC H2Y 2A1
+GST 80219 4471 RT0001
+
+                                                                       INVOICE
+
+Invoice No.: OPP-3341
+Invoice Date: 2026-06-20
+Due Date: 2026-07-20
+
+Bill To
+Kestrel Operations Inc.
+Accounts Payable
+1900 Larch Street, Suite 400
+Portland, OR 97209
+
+Description                                    Qty   Unit Price         Amount
+------------------------------------------------------------------------------
+Shrink wrap film, 18 in x 1500 ft               24        27.90         669.60
+Edge protectors, 36 in (bundle of 50)           10        22.40         224.00
+------------------------------------------------------------------------------
+Subtotal                                                                893.60
+GST 5%                                                                   44.68
+Total Due                                                           938.28 CAD
+
+Payment terms: Net 30
+All amounts in CAD.

@@ -1,0 +1,19 @@
+VENDOR ONBOARDING PROCEDURE
+Owner: Procurement
+Effective: 2026-03-15
+
+Overview
+--------
+New vendors must be approved by Procurement before a purchase order can be issued to them.
+
+Required documents
+------------------
+Vendors provide a completed W-9 or VAT registration certificate, a bank letter confirming account ownership, and proof of insurance with at least 2,000,000.00 of public liability cover.
+
+Bank detail changes
+-------------------
+Requests to change vendor bank details are verified by calling the vendor on a phone number already on file, never a number supplied in the change request itself.
+
+Review cycle
+------------
+Active vendors are reviewed every 24 months. Vendors with no purchase order in 18 months are deactivated.
