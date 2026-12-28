@@ -1,0 +1,38 @@
+{
+  "name": "documind-web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"e2e/**/*.ts\"",
+    "format:check": "prettier --check \"src/**/*.{ts,tsx,css}\" \"e2e/**/*.ts\"",
+    "gen:api": "openapi-typescript ../docs/api/openapi.json -o src/lib/api-schema.ts",
+    "e2e": "playwright test",
+    "screenshots": "playwright test e2e/05-screenshots.spec.ts"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@fontsource/source-serif-4": "5.3.2",
+    "@tanstack/react-query": "5.108.9",
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.17.0",
+    "eslint-config-next": "16.5.3",
+    "openapi-typescript": "7.13.0",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  }
+}

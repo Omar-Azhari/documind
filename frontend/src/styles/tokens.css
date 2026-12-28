@@ -1,0 +1,103 @@
+/*
+ * DocuMind design tokens - "Reading room for operations".
+ * Paper-like ivory canvas, white document surfaces, ink type, warm-grey hairlines and one cobalt accent.
+ * Status colours always travel with a glyph and a word; colour alone never carries meaning.
+ * Contrast (WCAG 2.2 AA) was checked for every text/background pair used below.
+ */
+:root {
+  /* colour: surfaces */
+  --canvas: #f5f2eb; /* ivory stone - app background */
+  --surface: #ffffff; /* document surfaces, tables, panels */
+  --surface-raised: #ffffff; /* floating layers (menus, dialogs, drawers) */
+  --surface-sunken: #ece8df; /* gutter behind rendered pages */
+  --surface-hover: #f8f6f1;
+  --surface-selected: #eef1f8;
+
+  /* colour: text */
+  --text: #1c2127; /* ink - 15.6:1 on surface */
+  --text-muted: #59616c; /* slate - 6.2:1 on surface, 5.5:1 on canvas */
+  --text-inverse: #ffffff;
+
+  /* colour: lines */
+  --border: #e2ddd2; /* warm-grey hairline */
+  --border-strong: #c9c2b4;
+  --border-input: #8f887b; /* 3.4:1 on surface - meets 1.4.11 for input boundaries */
+
+  /* colour: accent (deep cobalt) */
+  --accent: #2446a0; /* 8.5:1 on surface */
+  --accent-hover: #1b3782;
+  --accent-soft: #e9eef9;
+  --accent-text-on: #ffffff;
+  --focus: #2446a0;
+
+  /* colour: status (text colours are AA on their soft backgrounds) */
+  --positive: #2b6440;
+  --positive-soft: #e7f1ea;
+  --positive-border: #a9cdb4;
+  --warning: #7d5300;
+  --warning-soft: #fbf2de;
+  --warning-border: #e2c681;
+  --destructive: #a12f2a;
+  --destructive-hover: #872622;
+  --destructive-soft: #f9e8e6;
+  --destructive-border: #e0aaa6;
+  --neutral-soft: #efece6;
+
+  /* evidence highlight on documents: a marker stroke, not a glow */
+  --evidence: rgba(242, 186, 22, 0.32);
+  --evidence-line: #b7860b;
+  --evidence-active: rgba(36, 70, 160, 0.18);
+  --evidence-active-line: #2446a0;
+
+  /* typography */
+  --font-ui: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --font-doc: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --fs-xs: 0.75rem; /* 12 */
+  --fs-sm: 0.8125rem; /* 13 - dense tables */
+  --fs-md: 0.875rem; /* 14 - default UI */
+  --fs-lg: 1rem; /* 16 */
+  --fs-xl: 1.25rem; /* 20 - page titles */
+  --fs-2xl: 1.5rem; /* 24 - rare: metric values */
+  --lh-tight: 1.25;
+  --lh-ui: 1.45;
+  --lh-doc: 1.6;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+
+  /* spacing (4px grid) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+
+  /* density */
+  --row-h: 36px; /* table rows */
+  --row-h-compact: 32px;
+  --control-h: 32px;
+  --control-h-lg: 36px;
+  --nav-w: 216px;
+
+  /* shape and depth: restrained radii, shadows only on floating layers */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --shadow-float: 0 8px 24px rgba(28, 33, 39, 0.12), 0 1px 3px rgba(28, 33, 39, 0.08);
+  --shadow-page: 0 1px 2px rgba(28, 33, 39, 0.08);
+
+  /* motion */
+  --dur-fast: 120ms;
+  --dur-base: 160ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+  }
+}
