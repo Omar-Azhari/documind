@@ -1,0 +1,11 @@
+# Normalise text to LF everywhere so offsets and checksums match between Windows and Linux.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+
+# Upload fixtures are byte-exact test inputs; never convert them.
+fixtures/** binary
